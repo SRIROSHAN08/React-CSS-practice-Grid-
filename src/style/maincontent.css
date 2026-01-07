@@ -1,64 +1,69 @@
-html,body{
-    margin: 0;
-    padding: 0;
+*{
     box-sizing: border-box;
 }
-
-.main-head{
-    padding: 20px 40px;
-    max-width: 900px;
-    margin: 0 auto;
+body{
+    margin: 0;
+    background: #f2f2f2;   
 }
 
-.maincontent{
-    display: flex;
-    gap: 20px;
-    padding: 20px 40px;
-    align-items: flex-start;
-    margin: 0 auto;
+h1, h2, h3, p {
+  margin: 0;
 }
 
-
-.main-image-container{
-    width: 155px;
-    height: 150px;
-    border-radius: 10px;
-    overflow: hidden;
-    flex-shrink: 0;
-    margin-right: 19px;
-}
-.main-image{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+.main-image-container {
+  overflow: hidden;
+  width: 100%;
+  height: 155px;
+  border-radius: 5px;
+  margin: 0;
 }
 
-.marker-png{
-    width: 20px;
-    margin-right: 4px;
+.main-image {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
 }
 
-
-.info-container {
-    display: flex;
-    flex-direction: column;
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
 }
 
-.location{
-    display: flex;
-    align-items: center;
-    gap: 6px;
+.card {
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+  width: fit-content;
+  background-color: #ffffff;
 }
 
-.entry-text{
-    max-width: 500px;
-    line-height: 1.5;
+.card:hover {
+  transform: translateY(-5px);
 }
 
-a:hover{
-    color: brown;
+.primary-icons {
+  margin-top: 5px;
+  margin-right: 2px;
+  width: 20px;
+  height: 20px;
 }
 
-article a{
-    color: red;
+.flex-box {
+  display: flex;
+}
+
+.card h3 {
+  margin: 12px 0 6px;
+  font-size: 18px;
+}
+
+.card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #444;
 }
